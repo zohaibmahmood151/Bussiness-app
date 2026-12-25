@@ -1,5 +1,4 @@
-const apiBaseUrl = (import.meta.env.VITE_API_URL || 'http://3.227.255.196/api').replace(/\/$/, '')
-
+const apiBaseUrl = (import.meta.env.VITE_API_URL || 'https://d3239w49yps1x8.cloudfront.net/api').replace(/\/$/, '')
 export async function apiRequest(path, { method = 'GET', body, token } = {}) {
   let response
   try {
